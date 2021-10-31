@@ -1,16 +1,14 @@
-[Home](https://github.com/JacobMoller/BDSAProject/wiki)
-<details>
-  <summary>Code</summary>
+# BDSA 2021 - Mr. Stacks Fangruppe
+---
 
-  # Code
-  1. A numbered
-  2. list
-</details>
+* [Home](https://github.com/JacobMoller/BDSAProject/wiki)
+* [Getting Started](https://github.com/JacobMoller/BDSAProject/wiki)
+* [License](https://github.com/JacobMoller/BDSAProject/wiki)
 
-<details>
-  <summary>Documentation</summary>
+## Documentation
+* Bla
+* bla
 
-  # Documentation
-  1. A numbered
-  2. [Test](https://github.com/JacobMoller/BDSAProject/wiki/Code)
-</details>
+## Code
+* Bla
+* bla
