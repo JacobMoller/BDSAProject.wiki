@@ -3,6 +3,7 @@
 
 * [Home](https://github.com/JacobMoller/BDSAProject/wiki)
 * [Getting Started](https://github.com/JacobMoller/BDSAProject/wiki)
+* [Commands - Cheat Sheet](https://github.com/JacobMoller/BDSAProject/wiki)
 * [License](https://github.com/JacobMoller/BDSAProject/wiki)
 
 ## Documentation
