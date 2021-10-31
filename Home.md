@@ -1,1 +1,6 @@
-Welcome to the BDSAProject wiki!
+Welcome to the BDSAProject wiki for Mr. Stacks Fangruppe!
+
+## Getting Started
+
+## License
+
