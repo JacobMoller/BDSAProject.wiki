@@ -11,5 +11,5 @@
 * bla
 
 ## Code
-* [Overview](https://github.com/JacobMoller/BDSAProject/wiki/Test)
+* [Overview](https://github.com/JacobMoller/BDSAProject/wiki/Code-Overview)
 * [Code Tests](https://github.com/JacobMoller/BDSAProject/wiki/Test)
