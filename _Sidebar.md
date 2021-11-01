@@ -12,4 +12,4 @@
 
 ## Code
 * Bla
-* [Test](https://github.com/JacobMoller/BDSAProject/wiki/Test)
+* [Code Tests](https://github.com/JacobMoller/BDSAProject/wiki/Test)
