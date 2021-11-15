@@ -8,7 +8,7 @@ $connectionString = "Server=localhost;Database=ProjectBank;User Id=sa;Password=P
 
 ```powershell
 dotnet user-secrets set "ConnectionStrings:ProjectBank" "$connectionString"
-´´´
+```
 
 ```powershell
 docker compose up
