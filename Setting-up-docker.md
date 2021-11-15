@@ -5,6 +5,7 @@
 ```powershell
 $connectionString = "Server=localhost;Database=ProjectBank;User Id=sa;Password=P@55w0rd"
 ```
+
 ```powershell
 dotnet user-secrets set "ConnectionStrings:ProjectBank" "$connectionString"
 ´´´
