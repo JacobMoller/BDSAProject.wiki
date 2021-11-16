@@ -35,6 +35,11 @@ If it throws an error saying something like "the dotnet command doesnt exist" do
 dotnet tool install --global dotnet-ef
 ```
 
+If it throws an error saying that the toos is outdated do this: 
+```powershell
+dotnet tool update --global dotnet-ef
+```
+
 8. In VSCode Open a new powershell, navigate to ProjectBank.Server and write:
 ```powershell
 dotnet run
