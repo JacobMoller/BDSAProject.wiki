@@ -30,6 +30,10 @@ docker compose up
 ```powershell
 dotnet ef database update -s ../ProjectBank.Server 
 ```
+If it throws an error saying something like "the dotnet command doesnt exist" do this: 
+```powershell
+dotnet tool install --global dotnet-ef
+```
 
 8. In VSCode Open a new powershell, navigate to ProjectBank.Server and write:
 ```powershell
@@ -39,3 +43,15 @@ dotnet run
 9. Go to Azure Data Studio, refesh the database and verify that test data exists. 
 
 Our Entities are not correct so the tables have not migrated correctly. 
+
+10. From now on you do not need to run the docker compose to run the database. 
+
+To start the database run: 
+```powershell
+docker start bdsaproject_db_1
+```
+
+To stop the database run: 
+```powershell
+docker start bdsaproject_db_1
+```
