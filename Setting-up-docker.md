@@ -53,5 +53,5 @@ docker start bdsaproject_db_1
 
 To stop the database run: 
 ```powershell
-docker start bdsaproject_db_1
+docker stop bdsaproject_db_1
 ```
