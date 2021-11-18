@@ -14,7 +14,7 @@ dotnet test /p:CollectCoverage=true /p:CoverletOutputFormat=cobertura /p:Exclude
 ```
 3. In a powershell terminal run the following command from the Infrastructure.Tests folder.
 ```powershell
-reportgenerator "-reports:coverage.cobertura.xml" "-targetdir:./Reports"
+reportgenerator "-reports:Reports/coverage.cobertura.xml" "-targetdir:./Reports"
 ```
 4. The command has generated a bunch of files in the Infrastructure.Tests/Reports folder.
 5. Open the index.html to view the report
