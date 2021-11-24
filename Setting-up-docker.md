@@ -1,9 +1,18 @@
 # Setup
-1. Pull the ProjectBankContext branch. 
+1. Pull the fixMain branch. 
 2. Start your Docker App
-3. Inside VSCode navigate to ProjectBank.Server and write this: 
+3. You have to choose a password for your database and put it inside a .local folder. This folder has to be in the root project (at the same level as the solution file as seem below.) Put the password inside the db_password file and put the following connectionstring in side the connection_string file.
+
+!**Remeber to put your own password in the connectionstring**!: 
+
+Server=localhost;Database=ProjectBank;User Id=sa;Password=YourSuperCoolPassword
+
+![Local Folder Location](https://github.com/JacobMoller/BDSAProject/blob/fixMain/pictures/localFolder.png)
+
+3. Inside VSCode navigate to ProjectBank/Server and write this: 
+
 ```powershell
-$connectionString = "Server=localhost;Database=ProjectBank;User Id=sa;Password=P@55w0rd"
+$connectionString = "Your Connectionstring from your connection_string file"
 ```
 
 ```powershell
@@ -22,20 +31,20 @@ docker compose up
 > - Server: localhost
 > - Auth type: SQL login
 > - User name: sa
-> - Password: P@55w0rd
+> - Password: Your Password
 
 6. Verify that you can open the connection. 
 
-7. In VSCode Open a new powershell, navigate to ProjectBank.Infrastructure and write:
+7. In VSCode Open a new powershell, navigate to ProjectBank/Infrastructure and write:
 ```powershell
-dotnet ef database update -s ../ProjectBank.Server 
+dotnet ef database update -s ../Server 
 ```
 If it throws an error saying something like "the dotnet command doesnt exist" do this: 
 ```powershell
 dotnet tool install --global dotnet-ef
 ```
 
-If it throws an error saying that the toos is outdated do this: 
+If it throws an error saying that the tool is outdated do this: 
 ```powershell
 dotnet tool update --global dotnet-ef
 ```
@@ -44,6 +53,8 @@ dotnet tool update --global dotnet-ef
 ```powershell
 dotnet run
 ```
+
+If the app does not run it cause is probably that the latest migration is outdated. Follow the "Migration" guide and then repeat step 8. 
 
 9. Go to Azure Data Studio, refesh the database and verify that test data exists. 
 
