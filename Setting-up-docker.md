@@ -54,7 +54,7 @@ dotnet tool update --global dotnet-ef
 dotnet run
 ```
 
-If the app does not run it cause is probably that the latest migration is outdated. Follow the "Migration" guide and then repeat step 8. 
+If the app does not run it cause is probably that the latest migration is outdated. Follow the [[Migration Guide|Migration Guide]] guide and then repeat step 8. 
 
 9. Go to Azure Data Studio, refesh the database and verify that test data exists. 
 
