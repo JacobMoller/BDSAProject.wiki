@@ -2,8 +2,6 @@ Welcome to the BDSAProject wiki for Mr. Stacks Fangruppe!
 
 ## Getting Started
 
-## Commands - Cheat Sheet
-
 1. Clone the repository using:
 ```
 git clone https://github.com/JacobMoller/BDSAProject.git
@@ -14,6 +12,8 @@ git clone https://github.com/JacobMoller/BDSAProject.git
 dotnet run
 ```
 4. Open the localhost connection in a browser
+## Commands - Cheat Sheet
+
 ### General
 To run the program go to ProjectBank/Server and run:
 ```
