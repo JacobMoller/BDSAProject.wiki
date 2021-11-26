@@ -10,6 +10,7 @@ To run the program go to ProjectBank/Server and run:
 dotnet run
 ```
 ### Docker
+#### Setup Docker
 [Help setting up docker](https://github.com/JacobMoller/BDSAProject/wiki/Setting-up-docker#setup)
 #### Update to a new migration
 From the ProjectBank/Infrastructure folder:
