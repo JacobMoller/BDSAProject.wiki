@@ -11,7 +11,7 @@ dotnet run
 ```
 ### Docker
 #### Setup Docker
-[Help setting up docker](https://github.com/JacobMoller/BDSAProject/wiki/Setting-up-docker#setup)
+See the [Setting up Docker](https://github.com/JacobMoller/BDSAProject/wiki/Setting-up-docker#setup) article.
 #### Update to a new migration
 From the ProjectBank/Infrastructure folder:
 ```
