@@ -19,7 +19,7 @@ dotnet ef database update -s ../Server
 ```
 ### Testing
 #### Generate Test Report
-[Generate Test Report](https://github.com/JacobMoller/BDSAProject/wiki/Generating-test-reports)
+See the [Generate Test Report](https://github.com/JacobMoller/BDSAProject/wiki/Generating-test-reports) article.
 
 ## License
 GPL FLOSS license.
