@@ -18,7 +18,7 @@ From the ProjectBank/Infrastructure folder:
 dotnet ef database update -s ../Server 
 ```
 ### Testing
-#### Generate Test Report
+#### Generate Test Report (Coverlet coverage report)
 See the [Generate Test Report](https://github.com/JacobMoller/BDSAProject/wiki/Generating-test-reports) article.
 
 ## License
