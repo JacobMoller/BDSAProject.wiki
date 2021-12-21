@@ -1,13 +1,11 @@
 # Setup
-1. Pull the fixMain branch. 
+1. Pull the main branch. 
 2. Start your Docker App
 3. You have to choose a password for your database and put it inside a .local folder. This folder has to be in the root project (at the same level as the solution file as seem below.) Put the password inside the db_password file and put the following connectionstring in side the connection_string file.
 
-!**Remeber to put your own password in the connectionstring**!: 
+!**Remember to put your own password in the connectionstring**!: 
 
-Server=localhost;Database=ProjectBank;User Id=sa;Password=YourSuperCoolPassword
-
-![Local Folder Location](https://github.com/JacobMoller/BDSAProject/blob/fixMain/pictures/localFolder.png)
+Server=localhost;Database=ProjectBank;User Id=sa;Password=[YourSuperCoolPassword]
 
 3. Inside VSCode navigate to ProjectBank/Server and write this: 
 
